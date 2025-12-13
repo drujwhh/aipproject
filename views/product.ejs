@@ -1,0 +1,47 @@
+<% layout('layout') -%>
+
+<div class="container product-page fade-in">
+
+  <!-- Заголовок товара -->
+  <h1 class="product-title"><%= title %></h1>
+
+  <!-- Изображение товара -->
+  <div class="product-image-wrapper">
+    <img src="<%= image %>" alt="<%= title %>">
+  </div>
+
+  <!-- Описание -->
+  <div class="product-section">
+    <h2 class="section-title">Описание</h2>
+    <p class="section-text"><%= description %></p>
+  </div>
+
+  <!-- Польза -->
+  <div class="product-section">
+    <h2 class="section-title">Польза</h2>
+
+    <ul class="list-group mb-3">
+      <% benefits.forEach(b => { %>
+        <li class="list-group-item"><%= b %></li>
+      <% }) %>
+    </ul>
+
+  </div>
+
+  <!-- Противопоказания -->
+  <div class="product-section">
+    <h2 class="section-title">Противопоказания</h2>
+
+    <ul class="mb-4">
+      <% cautions.forEach(c => { %>
+        <li class="risk-item"><%= c %></li>
+      <% }) %>
+    </ul>
+
+  </div>
+
+</div>
+
+
+
+
