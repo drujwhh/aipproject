@@ -1,0 +1,249 @@
+/* ===============================
+   ОСНОВА ТЕМ
+================================ */
+
+:root {
+    --transition: 0.3s ease;
+}
+
+/* Светлая тема */
+.light-theme {
+    --bg: #ffffff;
+    --text: #0a2540;
+    --subtext: #4a4a4a;
+    --card-bg: #f7faff;
+    --card-border: #d0e2ff;
+    --glow: rgba(160, 200, 255, 0.5);
+}
+
+/* Тёмная тема */
+.dark-theme {
+    --bg: #0d1117;
+    --text: #ffffff;
+    --subtext: #cccccc;
+    --card-bg: #111827;
+    --card-border: #1f2937;
+    --glow: rgba(0, 119, 255, 0.4);
+}
+
+/* ===============================
+   БАЗОВЫЕ СТИЛИ
+================================ */
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: var(--transition);
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===============================
+   НАВБАР
+================================ */
+
+.navbar {
+    background: var(--bg);
+    transition: var(--transition);
+    padding: 15px 40px;
+    box-shadow: 0 0 25px var(--glow);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.navbar-brand,
+.nav-link {
+    color: var(--text) !important;
+    font-weight: 600;
+}
+
+/* ===============================
+   ГЕРО БАННЕР
+================================ */
+
+.hero {
+    margin: 40px auto;
+    padding: 100px 40px;
+    border-radius: 30px;
+    text-align: center;
+    color: #fff;
+    transition: var(--transition);
+    box-shadow: 0 0 60px var(--glow);
+}
+
+/* Светлая тема баннера */
+.light-theme .hero {
+    background: linear-gradient(90deg, #e8f0ff, #d2e2ff, #bcd4ff);
+}
+
+.light-theme .hero h1,
+.light-theme .hero p {
+    color: #0a2540 !important;
+}
+
+/* Тёмная тема баннера */
+.dark-theme .hero {
+    background: linear-gradient(90deg, #0a1a2f, #0f2342, #12315d);
+}
+
+/* ===============================
+   БЛОК ОПИСАНИЯ НА ПРОДУКТЕ
+================================ */
+
+.product-description {
+    font-size: 20px;
+    color: var(--subtext);
+}
+
+/* ===============================
+   КАРТИНКА ПРОДУКТА
+================================ */
+
+.product-image-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.product-image-wrapper img {
+    width: 80%;
+    max-width: 700px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px var(--glow);
+    transition: transform 0.3s ease;
+}
+
+.product-image-wrapper img:hover {
+    transform: scale(1.03);
+}
+
+/* ===============================
+   БАРЫ ПОЛЬЗЫ
+================================ */
+
+.list-group-item {
+    margin-bottom: 12px;
+    border-radius: 14px !important;
+    padding: 18px 22px;
+    font-size: 20px;
+    transition: var(--transition);
+}
+
+/* Светлая тема — польза */
+.light-theme .list-group-item {
+    background: rgba(0, 110, 255, 0.08);
+    border-left: 6px solid #0080ff;
+    color: #00376b;
+}
+
+/* Тёмная тема — польза */
+.dark-theme .list-group-item {
+    background: rgba(0, 110, 255, 0.15);
+    border-left: 6px solid #4ba8ff;
+    color: #cfe8ff;
+}
+
+.list-group-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 20px var(--glow);
+}
+
+/* ===============================
+   ПРОТИВОПОКАЗАНИЯ (красные бары)
+================================ */
+
+.risk-item {
+    margin-bottom: 12px;
+    border-radius: 14px;
+    padding: 18px 22px;
+    font-size: 20px;
+    transition: var(--transition);
+}
+
+/* Светлая тема */
+.light-theme .risk-item {
+    background: rgba(255, 80, 80, 0.15);
+    border-left: 6px solid #ff3333;
+    color: #7a0000;
+}
+
+/* Тёмная тема */
+.dark-theme .risk-item {
+    background: rgba(255, 60, 60, 0.2);
+    border-left: 6px solid #ff5050;
+    color: #ffcccc;
+}
+
+.risk-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 20px rgba(255, 60, 60, 0.5);
+}
+
+/* ===============================
+   КАРТОЧКИ ТОВАРОВ НА ГЛАВНОЙ
+================================ */
+
+.product-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: var(--transition);
+    box-shadow: 0 0 25px var(--glow);
+    border: 1px solid var(--card-border);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 50px var(--glow);
+}
+
+/* Более читаемый текст на карточках */
+.product-card .card-title {
+    color: var(--text) !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.product-card .card-text {
+    color: var(--subtext) !important;
+}
+
+/* ===============================
+   КНОПКИ
+================================ */
+
+.btn-primary {
+    background: #007bff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background: #0064d7;
+    box-shadow: 0 0 20px rgba(0, 119, 255, 0.5);
+}
+
+/* ===============================
+   АДАПТИВ
+================================ */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .list-group-item,
+    .risk-item {
+        font-size: 18px;
+    }
+
+    .product-image-wrapper img {
+        width: 100%;
+    }
+}
+

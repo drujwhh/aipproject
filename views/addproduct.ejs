@@ -1,0 +1,40 @@
+<% layout('layout') -%>
+
+<div class="container fade-in" style="max-width: 700px;">
+
+    <h1 class="section-title text-center mb-4">
+        Добавление товара
+    </h1>
+
+    <form action="/admin/addproduct" method="POST" class="p-4 rounded shadow" 
+          style="background: var(--card-bg); border: 1px solid var(--card-border);">
+
+        <div class="mb-3">
+            <label class="form-label">Название товара</label>
+            <input type="text" class="form-control" name="title" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">URL картинки (например: /images/creatine.jpg)</label>
+            <input type="text" class="form-control" name="image" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Описание</label>
+            <textarea class="form-control" name="description" rows="3" required></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Польза (каждый пункт с новой строки)</label>
+            <textarea class="form-control" name="benefits" rows="4" required></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Противопоказания (каждый пункт с новой строки)</label>
+            <textarea class="form-control" name="cautions" rows="4" required></textarea>
+        </div>
+
+        <button class="btn btn-primary w-100 mt-3">Добавить товар</button>
+    </form>
+
+</div>
