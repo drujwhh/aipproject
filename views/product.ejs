@@ -1,0 +1,23 @@
+<% layout('layout') -%>
+
+<h2><%= title %></h2>
+
+<img src="<%= image %>" alt="<%= title %>" class="img-fluid">
+
+<h3>Описание</h3>
+<p><%= description %></p>
+
+<h3>Польза</h3>
+<ul class="list-group mb-3">
+    <% benefits.forEach(b => { %>
+        <li class="list-group-item"><%= b %></li>
+    <% }) %>
+</ul>
+
+<h3>Противопоказания</h3>
+<ul class="list-group mb-4">
+    <% cautions.forEach(c => { %>
+        <li class="list-group-item"><%= c %></li>
+    <% }) %>
+</ul>
+
